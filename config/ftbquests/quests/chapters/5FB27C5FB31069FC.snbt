@@ -1,0 +1,942 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "5FB27C5FB31069FC"
+	group: "1D0E618C92EE8561"
+	icon: "minecraft:egg"
+	id: "5FB27C5FB31069FC"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "315C4976F5C0551D"
+			tasks: [{
+				id: "0B85EE38A90C4B64"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:redstone_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 11.5d
+			y: -3.0d
+		}
+		{
+			id: "3465A6309BFCA622"
+			tasks: [{
+				id: "20B6BB246633B9FB"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:slime_chicken"
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 14.5d
+			y: -4.0d
+		}
+		{
+			id: "592806748D2CA2C1"
+			tasks: [{
+				id: "69203B5F5A6C9376"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:emerald_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 15.5d
+			y: -5.0d
+		}
+		{
+			id: "41E5C7B028DF5BFA"
+			tasks: [{
+				id: "254A03A0D44C90F9"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:brown_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 22.0d
+			y: -3.0d
+		}
+		{
+			id: "4F219DB3A21B3640"
+			tasks: [{
+				id: "44FC61BD8EF8D156"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:purple_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 20.0d
+			y: -2.0d
+		}
+		{
+			id: "577228C69EE6556D"
+			tasks: [{
+				id: "243FAC06745E7E9F"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:ghast_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 12.5d
+			y: -4.5d
+		}
+		{
+			id: "419EEFC1A10E7C65"
+			tasks: [{
+				id: "08095D1536284705"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:flint_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 10.5d
+			y: -3.0d
+		}
+		{
+			id: "12D82F4516CE15AB"
+			tasks: [{
+				id: "528AC8E642B3DABD"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:blaze_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 14.5d
+			y: -3.0d
+		}
+		{
+			id: "452D36A13F0EAA6B"
+			tasks: [{
+				id: "00D42B663408964E"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:lava_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 10.5d
+			y: -5.0d
+		}
+		{
+			id: "2FE0E9C6C7292D91"
+			tasks: [{
+				id: "7691A137D51949BA"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:lime_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 21.0d
+			y: -3.0d
+		}
+		{
+			id: "33EEC0A9F9ECD9BE"
+			tasks: [{
+				id: "65424124D7C80499"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:green_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 20.0d
+			y: -3.0d
+		}
+		{
+			id: "71DED96BBB5BB980"
+			tasks: [{
+				id: "075416DA761B3B0E"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:string_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 9.5d
+			y: -4.0d
+		}
+		{
+			id: "1D1D4669582C690B"
+			tasks: [{
+				id: "7541E7F46FBD6CDB"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:blue_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 20.0d
+			y: -4.0d
+		}
+		{
+			id: "45C6EF1ECC0299CF"
+			tasks: [{
+				id: "5A3960F45DFB4837"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:magma_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 13.5d
+			y: -5.0d
+		}
+		{
+			id: "284A1B96E7E84E63"
+			tasks: [{
+				id: "2D436E6ED2763D9D"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:obsidian_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 12.5d
+			y: -1.5d
+		}
+		{
+			id: "733E43A6176A791E"
+			tasks: [{
+				id: "539C350F41867EF5"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:yellow_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 22.0d
+			y: -2.0d
+		}
+		{
+			id: "4A27F599935978FC"
+			tasks: [{
+				id: "1818306A29EA2E64"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:glowstone_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 14.5d
+			y: -5.0d
+		}
+		{
+			id: "129A012B82164D81"
+			tasks: [{
+				id: "4F36601266C57E8A"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:orange_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 23.0d
+			y: -2.0d
+		}
+		{
+			id: "45320E7497A40AFC"
+			tasks: [{
+				id: "370AA295C940676D"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:cyan_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 21.0d
+			y: -4.0d
+		}
+		{
+			id: "3BE135F9152C9202"
+			tasks: [{
+				id: "0CDE00DA103B7D0F"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:quartz_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 13.5d
+			y: -2.0d
+		}
+		{
+			id: "5F5E37D07BDDE386"
+			tasks: [{
+				id: "03C180F944F97E44"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:white_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 23.0d
+			y: -5.0d
+		}
+		{
+			id: "58FD79E8F75361E4"
+			tasks: [{
+				id: "00AF9AE5E4C2C307"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:light_gray_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 22.0d
+			y: -5.0d
+		}
+		{
+			id: "4BA9BD3283584A24"
+			tasks: [{
+				id: "37792AF5231B8748"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:pink_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 23.0d
+			y: -4.0d
+		}
+		{
+			id: "1FE06029C7C5BFBE"
+			tasks: [{
+				id: "0EA6DD7961392F48"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:pshard_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 12.5d
+			y: -2.5d
+		}
+		{
+			id: "31AF5D9FAA7E94D3"
+			tasks: [{
+				id: "3E04A435BFA2978A"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:coal_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			id: "3922C0487AD22856"
+			tasks: [{
+				id: "03E5FAC8A268B4AD"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:snowball_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 9.5d
+			y: -2.0d
+		}
+		{
+			id: "7314509C674E0218"
+			tasks: [{
+				id: "079B11CC4C5A7736"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:netherwart_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 15.5d
+			y: -2.0d
+		}
+		{
+			id: "71D047C5E3B12232"
+			tasks: [{
+				id: "29F207D7A2AF411D"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:ender_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 15.5d
+			y: -4.0d
+		}
+		{
+			id: "1A7CD0D02C10FEB5"
+			tasks: [{
+				id: "182CB38D6966911C"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:log_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 9.5d
+			y: -3.0d
+		}
+		{
+			id: "43C65E68B1F82023"
+			tasks: [{
+				id: "14AF824776D674EA"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:water_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 12.5d
+			y: -3.5d
+		}
+		{
+			id: "0CD518E7876D9120"
+			tasks: [{
+				id: "77F6C884B43AF966"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:light_blue_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 22.0d
+			y: -4.0d
+		}
+		{
+			id: "7C1CA8911BD71568"
+			tasks: [{
+				id: "32D447D15CF70453"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:gray_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 21.0d
+			y: -5.0d
+		}
+		{
+			id: "79181FE968ACA3FD"
+			tasks: [{
+				id: "2EFC3B81304323E5"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:red_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 23.0d
+			y: -3.0d
+		}
+		{
+			id: "10960B623148A0B7"
+			tasks: [{
+				id: "7AD0FDCE78D6C903"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:glass_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 14.5d
+			y: -2.0d
+		}
+		{
+			id: "55697EBE36577947"
+			tasks: [{
+				id: "21AFE8B29067838E"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:magenta_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 21.0d
+			y: -2.0d
+		}
+		{
+			icon: {
+				Count: 1b
+				id: "chickens:chicken_item"
+				tag: {
+					ChickenType: {
+						id: "chickens:sand_chicken"
+					}
+				}
+			}
+			id: "09F16DF036F80E1C"
+			tasks: [{
+				id: "209A152ED785E1EC"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:sand_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 15.5d
+			y: -3.0d
+		}
+		{
+			id: "764EFE5CCEAEFC8A"
+			tasks: [{
+				id: "3B27338E89CC4CF8"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:gunpowder_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			id: "1B719A50858185BA"
+			tasks: [{
+				id: "0E4424DA2CFA34A2"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:pcrystal_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 13.5d
+			y: -4.0d
+		}
+		{
+			id: "5F2E9ADEC1653DC6"
+			tasks: [{
+				id: "742358720CF447D0"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:soulsand_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 11.5d
+			y: -4.0d
+		}
+		{
+			id: "47F1C59387D098BB"
+			tasks: [{
+				id: "37D9A28046C13314"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:black_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 20.0d
+			y: -5.0d
+		}
+		{
+			id: "2C01753E116BF2B2"
+			tasks: [{
+				id: "47672C8885AB5C71"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:gold_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 13.5d
+			y: -3.0d
+		}
+		{
+			id: "04BB4AE163578FEA"
+			tasks: [{
+				id: "3FF7197833E38795"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:leather_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 9.5d
+			y: -5.0d
+		}
+		{
+			id: "2B804BB76D92433F"
+			tasks: [{
+				id: "56E7A32FF47BBA5C"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:iron_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 11.5d
+			y: -5.0d
+		}
+		{
+			id: "47243E458BC5F3D2"
+			tasks: [{
+				id: "16F585CD4605CB94"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:clay_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 11.5d
+			y: -2.0d
+		}
+		{
+			id: "6DBE4FC498B17C07"
+			tasks: [{
+				id: "356467375E17A649"
+				item: {
+					Count: 1b
+					id: "chickens:chicken_item"
+					tag: {
+						ChickenType: {
+							id: "chickens:diamond_chicken"
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 12.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["7F0EF22AFEEAC209"]
+			id: "5699CCF0A3E5ED71"
+			tasks: [{
+				id: "426B9C3FF8FAEE26"
+				item: "chickens:roost"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5699CCF0A3E5ED71"]
+			id: "3303F6246FCDE73E"
+			tasks: [{
+				id: "0FCE7FFD26EB8035"
+				item: "chickensplus:roost_tier_1"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3303F6246FCDE73E"]
+			id: "0CBB0C8A77F445F9"
+			tasks: [{
+				id: "0716BC69EC1670A6"
+				item: "chickensplus:roost_tier_2"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0CBB0C8A77F445F9"]
+			id: "11495EBD9FA08FC3"
+			tasks: [{
+				id: "13404F6574AE148B"
+				item: "chickensplus:roost_tier_3"
+				type: "item"
+			}]
+			x: 17.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["11495EBD9FA08FC3"]
+			id: "250FE876B36BC26D"
+			tasks: [{
+				id: "29DFABF729D3D22E"
+				item: "chickensplus:roost_tier_4"
+				type: "item"
+			}]
+			x: 19.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["250FE876B36BC26D"]
+			id: "05FF60B940EF79AD"
+			tasks: [{
+				id: "5A535CC323EAEF82"
+				item: "chickensplus:roost_tier_5"
+				type: "item"
+			}]
+			x: 21.5d
+			y: 0.5d
+		}
+	]
+	title: "курочки"
+}
